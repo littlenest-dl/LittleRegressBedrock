@@ -1,0 +1,49 @@
+{
+  "entity_sounds": {
+    "entities": {
+      "bd:crib": {
+        "volume": 1.0,
+        "pitch": [
+          0.8,
+          1.2
+        ],
+        "events": {
+          "ambient": "mob.irongolem.say",
+          "hurt": {
+            "sound": "mob.bd_crib.hit",
+            "volume": [
+              0.1,
+              0.1
+            ],
+            "pitch": [
+              0.05,
+              0.05
+            ]
+          },
+          "death": {
+            "sound": "mob.bd_crib.death",
+            "volume": [
+              0.1,
+              0.1
+            ],
+            "pitch": [
+              0.05,
+              0.05
+            ]
+          },
+          "step": {
+            "sound": "mob.bd_crib.walk",
+            "volume": [
+              0.1,
+              0.1
+            ],
+            "pitch": [
+              0.05,
+              0.05
+            ]
+          }
+        }
+      }
+    }
+  }
+}

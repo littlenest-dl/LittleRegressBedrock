@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "LittleRegress MC Add-on",
+    "name": "LittleRegress",
+    "uuid": "a3c58fa9-a167-4e4a-8d7c-12100605c139",
+    "version": [
+      0,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      17,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "LittleRegress MC Add-on",
+      "type": "resources",
+      "uuid": "c98c70c0-19b7-4ba1-9176-16171b1760fe",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "2c68a33c-7094-4b86-906c-44eff496de72",
+      "version": [
+        0,
+        0,
+        1
+      ]
+    }
+  ]
+}
